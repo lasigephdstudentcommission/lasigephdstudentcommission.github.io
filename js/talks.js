@@ -4,7 +4,7 @@ Talks Functions
 
 $(document).ready(function () {
 
-    n_talks = 31;
+    n_talks = 33;
     showTalksInfo(n_talks);
 
 });
@@ -251,6 +251,16 @@ function showTalksInfo(talks = -1) {
             $("#talks_title").text("LASIGE Talks");
             $("#talks_subtitle").text("31st Edition");
             $("#talks_poster").html(`<img width="100%" margin="0" src="assets/img/events/Talks/talks_${talks}.png" alt="LASIGE Talks ${talks}th Edition poster" />`);
+            $("#talks_form").text("");
+            $("#talks_form").attr("href", "");
+            break;
+
+        case 32:
+        case 33:
+            const edition = talks === 32 ? "32nd Edition" : "33rd Edition";
+            $("#talks_title").text("LASIGE Talks");
+            $("#talks_subtitle").text(edition);
+            $("#talks_poster").html(`<img width="100%" margin="0" src="assets/img/events/Talks/talks_${talks}.png" alt="LASIGE Talks ${edition} poster" />`);
             $("#talks_form").text("");
             $("#talks_form").attr("href", "");
             break;
