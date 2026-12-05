@@ -40,6 +40,7 @@ const clubs = [
 
 // Container reference
 const container = document.getElementById("clubs-container");
+const clubsScriptUrl = document.currentScript.src;
 
 // Generate club cards.
 clubs.forEach(club => {
@@ -48,7 +49,7 @@ clubs.forEach(club => {
 
     row.innerHTML = `
         <h3 class="visually-hidden">${club.name}</h3>
-        <img src="${club.image}" alt="${club.name}" loading="lazy" width="360" height="100">
+        <img src="${new URL(club.image, clubsScriptUrl).href}" alt="${club.name}" loading="lazy" width="360" height="100">
         <p class="text-muted">${club.description}</p>
         ${club.details ? `<div class="club-details">${club.details}</div>` : ""}
     `;

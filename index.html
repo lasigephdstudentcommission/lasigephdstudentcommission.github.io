@@ -20,13 +20,14 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 
 
+    <link href="social_clubs/clubs.css" rel="stylesheet" />
 </head>
 
 <body id="page-top">
     <!-- Navigation-->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
         <div class="container">
-            <a class="navbar-brand" href="#page-top"><img src="assets/img/phdcommission_logo.png" alt="..." /></a>
+            <a class="navbar-brand" href="#page-top"><img src="assets/img/phdcommission_logo.png" alt="LASIGE PhD Student Commission home" /></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
                 aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                 Menu
@@ -38,7 +39,7 @@
                     <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
                     <li class="nav-item"><a class="nav-link" href="#team">Who we are</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contacts</a></li>
-                    <li class="nav-item nav-separator"><a class="nav-link" href="calendar/index.html">Calendar</a></li>
+                    <li class="nav-item nav-separator"><a class="nav-link" data-bs-toggle="modal" href="#portfolioModalCalendar">Calendar</a></li>
                 </ul>
             </div>
         </div>
@@ -136,7 +137,7 @@
                     -->
 
                     <!-- DEPRECATED
-                    
+
 
                     <div class="carousel-item" style="background-image: url(assets/img/header-bg.jpg);">
                         <div class="carousel-container">
@@ -163,7 +164,7 @@
                                     us on our Weekly Social activities with Clubs, LASIGE Friday Lunches and more! Click
                                     below to know more about these weeks activities</p>
                                 <div>
-                                    <a href="social_clubs/index.html" class="btn btn-primary btn-xl text-uppercase">Social Clubs</a>
+                                    <a data-bs-toggle="modal" href="#portfolioModalClubs" class="btn btn-primary btn-xl text-uppercase">Social Clubs</a>
                                     <a data-bs-toggle="modal" href="#portfolioModalTalks" class="btn btn-primary btn-xl text-uppercase">LASIGE Talks</a>
                                     <!-- <a data-bs-toggle="modal" href="#portfolioModalSocial" class="btn btn-primary btn-xl text-uppercase">Social</a> -->
                                 </div>
@@ -309,7 +310,7 @@
                 <div class="col-lg-4 col-sm-6 mb-4 ">
                     <!-- Portfolio item 2-->
                     <div class="portfolio-item ">
-                        <a class="portfolio-link" href="social_clubs/index.html">
+                        <a class="portfolio-link" data-bs-toggle="modal" href="#portfolioModalClubs">
                             <div class="portfolio-hover">
                                 <div class="portfolio-hover-content">
 
@@ -520,7 +521,7 @@
 
     Should your noble quest concern the footer that behaves strangely
     on larger screen sizes, know this:
-    
+
     Your journey must begin at commit d67414f.
     There, in those ancient times is where this peculiar creature 
     first emerged and began its mischief.
@@ -853,45 +854,69 @@
     </div>
 
     <!-- Portfolio Clubs modal popup-->
-    <div class="portfolio-modal modal fade " id="portfolioModalClubs" tabindex="-1 " role="dialog" aria-hidden="true ">
-        <div class="modal-dialog ">
-            <div class="modal-content ">
-                <div class="close-modal " data-bs-dismiss="modal"><img src="assets/img/close-icon.svg "
-                        alt="Close modal " /></div>
-                <div class="container ">
-                    <div class="row justify-content-center ">
-                        <div class="col-lg-8 ">
-                            <div class="modal-body ">
-                                <!-- Project details-->
-                                <!--
-                                <div class="navbar ">
-                                    <a href=" " onclick="showClubInfo(0); return false; ">Futsal</a>
-                                    <a href=" " onclick="showClubInfo(1); return false; " target="_blank ">Running</a>
-                                    <a href=" " onclick="showClubInfo(2); return false; " target="_blank ">Tabletop</a>
-                                </div>
-                                
-                                <h2 id="club_title" class=" text-uppercase "></h2>
-                                <p id="club_text" class="item-intro text-muted "> </p>
-                                <img id="club_img" class="img-fluid d-block mx-auto d-none" src="" alt="... " />
-                                <p>For more details visit
+    <div class="portfolio-modal modal fade" id="portfolioModalClubs" tabindex="-1" aria-labelledby="clubs-modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="close-modal border-0 bg-transparent" data-bs-dismiss="modal" aria-label="Close Social Clubs"><img src="assets/img/close-icon.svg" alt="" /></button>
+<section class="page-section" id="clubs">
+        <div class="container">
 
-                                    <a id="club_more" href=" " target="_blank ">our discord</a>
-                                </p>
-                                -->
-                                <h2 class="text-uppercase ">LASIGE Social Clubs</h2>
-                                <p class="item-intro text-muted "></p> <img class="img-fluid d-block mx-auto"
-                                    src="assets/img/social_clubs/lasige_clubs.png" alt="... " />
-                                <p class="item-intro text-muted "> <b>Join our social clubs through <a
-                                            href="https://discord.gg/bZtnJWYNJA" target="_blank">Discord</a>!</b></p>
-                                <p class="item-intro text-muted " style="text-align: left;">
-                                    <b>Tabletop Club:</b> Weekly sessions of exciting board games and great company!<br>
-                                    <b>Futsal Club:</b> Team spirit keeps the energy high and the competition
-                                    friendly!<br>
-                                    <b>Music Club:</b> Share, discover, and discuss your favorite tunes on Discord!<br>
-                                    <b>Running Club:</b> Share your running feats and hit the road together!<br>
-                                    <b>Arts & Crafts Club:</b> Craft, chat, and unwind together!<br>
-                                </p>
+            <div class="text-center mt-4">
+                <h2 id="clubs-modal-title" class="section-heading text-uppercase">Social Clubs</h2>
+            </div>
 
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center clubs-intro">
+                    <p class="text-muted">Take a break from research and connect with fellow LASIGE members through shared interests. From sports and board games to movies and creative projects, our social clubs are a chance to unwind, try something new, and get to know the people behind the research. Explore the clubs below and join us on Discord to find out about upcoming activities.</p>
+                    <a class="btn btn-primary text-uppercase" href="https://discord.gg/bZtnJWYNJA" target="_blank" rel="noopener noreferrer">Join us on Discord</a>
+                </div>
+            </div>
+
+            <!-- Clubs will be dynamically inserted here -->
+            <div id="clubs-container"></div>
+
+            <section class="clubs-create text-center" aria-labelledby="create-heading">
+                <h2 id="create-heading">Want to start a club?</h2>
+                <p class="text-muted">Have an activity you would love to share? Tell the PhD Student Commission about your idea and help bring LASIGE members together.</p>
+                <a href="mailto:lasige-phd-commission@listas.di.ciencias.ulisboa.pt">Contact the commission</a>
+            </section>
+
+        </div>
+    </section>
+            </div>
+        </div>
+    </div>
+
+    <div class="portfolio-modal modal fade" id="portfolioModalCalendar" tabindex="-1" aria-labelledby="calendar-modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <button type="button" class="close-modal border-0 bg-transparent" data-bs-dismiss="modal" aria-label="Close calendars"><img src="assets/img/close-icon.svg" alt="" /></button>
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <h2 id="calendar-modal-title" class="text-uppercase">Calendars</h2>
+                            <div class="calendar-body">
+                            <div class="calendar-subscriptions">
+              <p>
+                <a href="https://tinyurl.com/lasige-social-calendar" target="_blank" rel="noopener noreferrer">
+                  LASIGE Social Events
+                </a> (Google Calendar & Android)
+                <br>
+                <a href="webcal://calendar.google.com/calendar/ical/2b16f68172054cf2fb8c96d44e455409936f2b03d3a0b1c715135a50ddbc79b8%40group.calendar.google.com/public/basic.ics">Subscribe on iPhone / Apple Calendar</a>
+              </p>
+
+
+
+              <h5>On iPhone:</h5>
+              <ul>
+                <li>Tap “Subscribe on iPhone / Apple Calendar” above.</li>
+                <li>Follow the Calendar prompts and confirm the subscription.</li>
+                <li>If it does not open, go to Calendar → Calendars → Add Calendar → Add Subscription Calendar, then paste the <a href="https://calendar.google.com/calendar/ical/2b16f68172054cf2fb8c96d44e455409936f2b03d3a0b1c715135a50ddbc79b8%40group.calendar.google.com/public/basic.ics">calendar feed URL</a> (press and hold the link to copy it).</li>
+              </ul>
+
+
+                            </div>
+                            <img src="assets/img/templates/calendar.png" class="img-fluid rounded" alt="Guide to subscribing to the LASIGE social events calendar" />
                             </div>
                         </div>
                     </div>
@@ -1115,6 +1140,7 @@
     <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
     <!--<script src="https://cdn.startbootstrap.com/sb-forms-latest.js ">
     </script>-->
+    <script src="social_clubs/clubs.js"></script>
 </body>
 
 </html>

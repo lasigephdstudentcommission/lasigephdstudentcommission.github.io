@@ -11987,3 +11987,81 @@
 #events .section-intro {
     margin-bottom: 2rem;
 }
+
+#portfolioModalCalendar {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* Let the modal handle scrolling without a second page scrollbar gutter. */
+html:has(body.modal-open) {
+    overflow: hidden;
+}
+
+body.modal-open {
+    padding-right: 0 !important;
+}
+
+#portfolioModalCalendar .modal-dialog {
+    width: calc(100% - 2rem);
+    max-width: none;
+    margin: 1rem auto;
+    min-height: calc(100dvh - 2rem);
+}
+
+#portfolioModalCalendar .modal-content {
+    padding: 3.5rem 0;
+    min-height: calc(100dvh - 2rem);
+}
+
+#portfolioModalCalendar .modal-content > .container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+#portfolioModalCalendar .modal-content > .container > .row {
+    flex: 1;
+}
+
+#portfolioModalCalendar h2 {
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+#portfolioModalCalendar .calendar-subscriptions {
+    text-align: left;
+    margin: 0 auto 1rem;
+}
+
+#portfolioModalCalendar .calendar-subscriptions p {
+    margin-bottom: 1rem;
+}
+
+#portfolioModalCalendar .calendar-subscriptions ul {
+    margin-bottom: 0;
+}
+
+#portfolioModalCalendar .col-lg-8 {
+    width: 100%;
+    max-width: 720px;
+    display: flex;
+    flex-direction: column;
+}
+
+#portfolioModalCalendar .calendar-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#portfolioModalCalendar .calendar-body > img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 25vh;
+    height: auto;
+    margin: 0 auto;
+}
