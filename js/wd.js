@@ -425,9 +425,11 @@ function showWDMain(wd = -1) {
 
                 default:
                     $("#wd_media").html(``);
-                    $("#wd_main").html(`<img class="img-fluid d-block mx-auto " src="assets/img/events/wd/24/program.png" alt="... " />`);
+                    $("#wd_main").html(`<img class="img-fluid d-block mx-auto " src="assets/img/events/WD2024/program.png" alt="Welcome Day 2024 program" />`);
                     break;
             }
+
+            break;
 
         case '2025':
 
@@ -471,7 +473,7 @@ function showWDMain(wd = -1) {
                             </p>
                         </details>
                     <li><strong>16:30</strong>      LASIGE Photo</li>
-                    <li><strong>16:45</strong>      Coffe Break and Poster Session (LASIGE Summer of Research)</li>
+                    <li><strong>16:45</strong>      Coffee Break and Poster Session (LASIGE Summer of Research)</li>
                     <li><strong>17:45</strong>      Hi! from the PhD Student Commission</li>
                     <li><strong>18:00</strong>      Keynote by Miguel Garcia - A PhD: More than just a title</li>
                         <details>
