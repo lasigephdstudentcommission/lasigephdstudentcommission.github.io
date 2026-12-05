@@ -40,24 +40,15 @@ const clubs = [
 // Container reference
 const container = document.getElementById("clubs-container");
 
-// Generate club sections
+// Generate club cards.
 clubs.forEach(club => {
-    const row = document.createElement("div");
-    row.className = "row club-row mb-7"; // spacing between clubs
+    const row = document.createElement("article");
+    row.className = "club-card";
 
     row.innerHTML = `
-        <div class="col-lg-8">
-
-            <img src="${club.image}" class="img-fluid mb-3">
-
-            <p class="text-muted">${club.description}</p>
-
-        </div>
-
-        <!-- Centered divider with extra space below -->
-        <div class="w-100 text-center">
-            <hr style="width: 50%; margin: 30px auto 50px auto;">
-        </div>
+        <h3 class="visually-hidden">${club.name}</h3>
+        <img src="${club.image}" alt="${club.name}" loading="lazy" width="360" height="100">
+        <p class="text-muted">${club.description}</p>
     `;
 
     container.appendChild(row);

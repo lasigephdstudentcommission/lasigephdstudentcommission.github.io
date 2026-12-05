@@ -4,9 +4,9 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
+    <meta name="description" content="Discover LASIGE social clubs and join fellow members for sports, games, music, movies, and creative activities." />
     <meta name="author" content="" />
-    <title>LASIGE - PhD Student Commission</title>
+    <title>Social Clubs - LASIGE PhD Student Commission</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="../assets/img/logo.png" />
@@ -24,22 +24,7 @@
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 
-    <style>
-        /* Ensure clubs images + text are left-aligned, divider centered */
-        #clubs-container .club-row {
-            text-align: left;
-        }
-
-            #clubs-container .club-row img {
-                display: block;
-                margin-bottom: 0.5rem;
-            }
-
-        #clubs-container hr {
-            width: 50%;
-            margin: 30px auto 50px auto;
-        }
-    </style>
+    <link href="clubs.css" rel="stylesheet" />
 </head>
 
 <body id="page-top">
@@ -67,8 +52,6 @@
         </div>
     </nav>
 
-    <div style="height: 35px;"></div>
-
     <!-- Page Content -->
     <section class="page-section" id="clubs">
         <div class="container">
@@ -77,17 +60,10 @@
                 <h2 class="section-heading text-uppercase">Social Clubs</h2>
             </div>
 
-            <br>
-
             <div class="row justify-content-center">
-                <div class="col-lg-8 text-center">
-                    <p>
-                        Join our social clubs through
-                        <a href="https://discord.gg/bZtnJWYNJA" target="_blank">LASIGE Discord</a>.
-                    </p>
-                    <br>
-                    <hr>
-                    <br>
+                <div class="col-lg-8 text-center clubs-intro">
+                    <p class="text-muted">Take a break, meet fellow LASIGE members, and find something you enjoy.</p>
+                    <a class="btn btn-primary text-uppercase" href="https://discord.gg/bZtnJWYNJA" target="_blank" rel="noopener noreferrer">Join us on Discord</a>
                 </div>
             </div>
 
@@ -96,8 +72,6 @@
 
         </div>
     </section>
-
-    <div style="height: 50px;"></div>
 
     <!-- Bootstrap core JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
