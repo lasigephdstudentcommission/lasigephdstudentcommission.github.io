@@ -11289,18 +11289,6 @@
     background-color: darkgrey;
   }
   
-  #hero .carousel-item.sor-slide .sor-logo {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    max-width: 85%;
-    width: auto;
-    height: auto;
-    z-index: 1;
-    pointer-events: none;
-  }
-  
   #hero .carousel-item.sor-slide .carousel-container {
     z-index: 2;
   }
@@ -11327,14 +11315,20 @@
   
   #hero .carousel-content {
     text-align: center;
-    background-color: rgba(0, 0, 0, 0.95);
+    background-color: rgba(255, 255, 255, 0.1);
     padding: 20px;
-    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 12px;
     max-width: 1000px;
-    border: 3px solid rgba(255, 255, 255, 1);
   }
   
+  #hero .recruit-slide .carousel-content {
+    width: calc(100% - 3rem);
+    max-width: 1100px;
+  }
+
   #hero h2 {
+    text-transform: uppercase;
     color: #fff;
     margin-bottom: 30px;
     font-size: 48px;
@@ -11969,3 +11963,27 @@
         font-size: 30px;
         text-decoration: none;
     }
+
+/* Give the home page introductions room to breathe without oversized gaps. */
+#vision,
+#events {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+#vision .section-heading,
+#events .section-heading {
+    margin-bottom: 1.25rem;
+}
+
+.section-intro p {
+    margin-bottom: 0.75rem;
+}
+
+.section-intro p:last-child {
+    margin-bottom: 0;
+}
+
+#events .section-intro {
+    margin-bottom: 2rem;
+}
