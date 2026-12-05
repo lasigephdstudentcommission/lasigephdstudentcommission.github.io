@@ -36,6 +36,7 @@ function showWDInfo(wd = -1) {
             $("#wd_tabs").html(`
                                 <a href="" onclick="showWDMain(0); return false; ">Program</a>
                                 <a href="" onclick="showWDMain(1); return false; ">Dinner Menu</a>
+                                <a href="" onclick="showWDMain(2); return false; ">Posters</a>
                                 `);
             $("#wd_media").html(``);
             showWDMain(0);
@@ -144,7 +145,12 @@ function showWDMain(wd = -1) {
 
         case '2026':
             $("#wd_media").html(``);
-            if (wd === 1) {
+            if (wd === 2) {
+                $("#wd_main").html(`
+                    <h1 class="entry-title">Posters</h1>
+                    <embed src="assets/img/events/WD2026/posters.pdf" width="500" height="700" style="max-width:100%;" type="application/pdf" title="LASIGE Welcome Day 2026 posters">
+                `);
+            } else if (wd === 1) {
                 $("#wd_main").html(`
                     <h1 class="entry-title">Dinner</h1>
                     <div class="entry-content">
